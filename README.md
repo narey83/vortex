@@ -14,7 +14,13 @@ For example, a team testing a change to a network control can compare two runs w
 
 ## Dashboard walkthrough
 
-The first three screenshots show VORTEX in browser simulation mode with fictional data and synthetic counters. The simulation sends no network traffic.
+The first four screenshots show VORTEX in browser simulation mode with fictional data and synthetic counters. The simulation sends no network traffic.
+
+### Configure a test
+
+The builder brings the target, traffic profile, rate and duration into one view. This example uses a fixture address in browser simulation mode.
+
+![VORTEX test builder showing the demo target, traffic profile, rate and duration before review](assets/screenshots/test-builder.png)
 
 ### Review a test
 
