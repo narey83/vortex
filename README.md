@@ -12,6 +12,28 @@ VORTEX is a network resilience testing project for security and infrastructure t
 
 For example, a team testing a change to a network control can compare two runs with the same test configuration and review how the observed delivery changed.
 
+## Dashboard walkthrough
+
+These screenshots show VORTEX in browser simulation mode with fictional data and synthetic counters. The simulation sends no network traffic.
+
+### Review a test
+
+Inspect the configuration and its limits before starting. Export the configuration to reuse it later.
+
+![VORTEX configuration review with the simulation settings and limits](assets/screenshots/plan.png)
+
+### Follow progress
+
+See elapsed time, synthetic counters and the stop control in the run view.
+
+![VORTEX simulation progress with counters and a stop button](assets/screenshots/progress.png)
+
+### Inspect results
+
+Reopen a run in the Results view, check how it ended and export the outcome alongside its configuration.
+
+![VORTEX simulation results with a retained run selector and report export buttons](assets/screenshots/results.png)
+
 ## Development status
 
 The dashboard, offline planning tools and isolated Linux lab are in development. Independent receiver reporting is being developed and tested. The project is currently scoped to isolated, authorised lab use.
