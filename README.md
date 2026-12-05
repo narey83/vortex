@@ -54,6 +54,12 @@ The demo shows settings for IP version, frame size, payload pattern, and packet 
 
 ![Expanded VORTEX packet options in the browser simulation](assets/screenshots/advanced-packet-options.png)
 
+### Check backend readiness
+
+The backend selector shows whether an option is available for live runs or only for offline configuration. In this demo, AF_XDP is listed as **offline interface only**. The expanded panel shows that dependency metadata was found, kernel support has yet to be checked, and device qualification is pending.
+
+![Demo VORTEX backend selector and expanded readiness panel showing AF_XDP as offline only](assets/screenshots/backend-readiness.png)
+
 ### Review a test
 
 Inspect the configuration and its limits before starting. Export the configuration to reuse it later.
@@ -87,5 +93,7 @@ This PDF was exported from a separate demo run in browser simulation mode. It ca
 ## Development status
 
 🚧 **VORTEX is in active development.** The dashboard, offline planning tools and isolated Linux lab continue to evolve. Independent receiver reporting is being developed and tested. The project is currently scoped to isolated, authorised lab use.
+
+**Planned PCAP support** includes importing a packet capture, editing a copy for an authorised lab and replaying it under bounded test limits. PCAP import, editing and replay are currently unavailable.
 
 This GitHub repository is the public project overview. Source code and developer documentation are maintained in a private Gitea repository. Public builds are currently unavailable.
