@@ -14,7 +14,7 @@ For example, a team testing a change to a network control can compare two runs w
 
 ## Dashboard walkthrough
 
-These screenshots show VORTEX in browser simulation mode with fictional data and synthetic counters. The simulation sends no network traffic.
+The first three screenshots show VORTEX in browser simulation mode with fictional data and synthetic counters. The simulation sends no network traffic.
 
 ### Review a test
 
@@ -33,6 +33,12 @@ See elapsed time, synthetic counters and the stop control in the run view.
 Reopen a run in the Results view, check how it ended and export the outcome alongside its configuration.
 
 ![VORTEX simulation results with a retained run selector and report export buttons](assets/screenshots/results.png)
+
+### Compare sender and receiver evidence
+
+In this demo report, the sender submitted 100 packets and the receiver matched 96 at its UDP socket. The report shows the two counters side by side, along with the retained observation window. The counters come from different measurement points, so the difference alone cannot establish packet loss. The screenshot uses synthetic data from a browser test.
+
+![Demo VORTEX receiver report showing 100 packets submitted and 96 packets matched at the UDP socket](assets/screenshots/receiver-report.png)
 
 ## Development status
 
