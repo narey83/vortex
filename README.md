@@ -2,6 +2,12 @@
 
 ![VORTEX logo](assets/brand/vortex-logo-dark-v1.png)
 
+![Status: active development](https://img.shields.io/badge/status-active%20development-orange)
+![Rust engine](https://img.shields.io/badge/Rust-engine-000000?logo=rust&logoColor=white)
+![.NET management API](https://img.shields.io/badge/.NET-management%20API-512BD4?logo=dotnet&logoColor=white)
+![React dashboard](https://img.shields.io/badge/React-dashboard-149ECA?logo=react&logoColor=white)
+[![Licence: Apache 2.0](https://img.shields.io/badge/licence-Apache%202.0-blue)](LICENSE)
+
 VORTEX is a network resilience testing project for security and infrastructure teams working in authorised labs. It helps teams understand how a service or network control responds to test traffic and compare results after a configuration change.
 
 ## What VORTEX does
@@ -46,8 +52,14 @@ In this demo report, the sender submitted 100 packets and the receiver matched 9
 
 ![Demo VORTEX receiver report showing 100 packets submitted and 96 packets matched at the UDP socket](assets/screenshots/receiver-report.png)
 
+### Preview the exported PDF report
+
+This PDF was exported from a separate demo run in browser simulation mode. It captures the test configuration, how the run ended, the sender counters and rate history in a shareable report.
+
+![Exported VORTEX demo PDF showing the configuration, sender outcome and rate history](assets/screenshots/exported-pdf-report.png)
+
 ## Development status
 
-The dashboard, offline planning tools and isolated Linux lab are in development. Independent receiver reporting is being developed and tested. The project is currently scoped to isolated, authorised lab use.
+🚧 **VORTEX is in active development.** The dashboard, offline planning tools and isolated Linux lab continue to evolve. Independent receiver reporting is being developed and tested. The project is currently scoped to isolated, authorised lab use.
 
 This GitHub repository is the public project overview. Source code and developer documentation are maintained in a private Gitea repository. Public builds are currently unavailable.
