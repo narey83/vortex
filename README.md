@@ -34,6 +34,12 @@ Projects group related test plans. The example shows the **Demo storefront** pro
 
 ![VORTEX Projects view showing the Demo storefront project and its three environments](assets/screenshots/projects-and-environments.png)
 
+### Reopen a saved test plan
+
+Saved offline plans belong to the selected environment. In **Demo storefront / Staging**, use **Reopen** to review or reuse a plan. Saving edits creates a new copy and preserves the original.
+
+![VORTEX saved test plans in the demo Staging environment, with Reopen buttons and two versions of the storefront API plan](assets/screenshots/saved-test-plans.png)
+
 ### Configure a test
 
 The builder brings the target, traffic profile, rate and duration into one view. This example uses a fixture address in browser simulation mode.
