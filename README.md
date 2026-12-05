@@ -60,6 +60,12 @@ The backend selector shows whether an option is available for live runs or only 
 
 ![Demo VORTEX backend selector and expanded readiness panel showing AF_XDP as offline only](assets/screenshots/backend-readiness.png)
 
+### See supported and planned test types
+
+The isolated lab has presets for UDP, ICMP echo, DNS queries, TCP SYN, and HTTP GET. The demo's expanded **Other attack vectors and requirements** panel shows an unavailable test type and describes the related lab simulation being considered.
+
+![Expanded VORTEX panel showing the unavailable test type and the proposed lab simulation](assets/screenshots/other-test-types.png)
+
 ### Review a test
 
 Inspect the configuration and its limits before starting. Export the configuration to reuse it later.
