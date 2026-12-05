@@ -10,13 +10,15 @@
 
 VORTEX is a network resilience testing project for security and infrastructure teams working in authorised labs. It helps teams understand how a service or network control responds to test traffic and compare results after a configuration change.
 
+## When to use VORTEX
+
+Use VORTEX when you need a repeatable before-and-after test of a service or network change in an authorised lab. For example, an infrastructure team preparing a gateway update can record a baseline with a bounded test, repeat the same test after the update, and compare the traffic observed by the receiver. The saved configuration and run report give the team a record of what changed and what each run observed.
+
 ## What VORTEX does
 
 - **Plan repeatable tests.** Use a web dashboard to define and review a test configuration, then export it for reuse.
 - **Run bounded tests in an isolated lab.** Follow progress during a test and review the recorded outcome afterwards.
 - **Compare sending with delivery.** A separate receiver is designed to measure which test packets arrived. Comparing its observations with the sender's counters helps teams spot differences between what was submitted and what reached the destination.
-
-For example, a team testing a change to a network control can compare two runs with the same test configuration and review how the observed delivery changed.
 
 ## Dashboard walkthrough
 
@@ -45,6 +47,12 @@ Saved offline plans belong to the selected environment. In **Demo storefront / S
 The builder brings the target, traffic profile, rate and duration into one view. This example uses a fixture address in browser simulation mode.
 
 ![VORTEX test builder showing the demo target, traffic profile, rate and duration before review](assets/screenshots/test-builder.png)
+
+### Expand advanced packet options
+
+The demo shows settings for IP version, frame size, payload pattern, and packet and bandwidth limits. The available options depend on the selected traffic profile.
+
+![Expanded VORTEX packet options in the browser simulation](assets/screenshots/advanced-packet-options.png)
 
 ### Review a test
 
