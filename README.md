@@ -20,13 +20,19 @@ For example, a team testing a change to a network control can compare two runs w
 
 ## Dashboard walkthrough
 
-The walkthrough opens at the demo sign-in screen, then uses browser simulation to show the test workflow with fictional data and synthetic counters. The simulation sends no network traffic.
+The walkthrough opens at the demo sign-in screen, shows how projects and environments organise work, then uses browser simulation to show the test workflow with fictional data and synthetic counters. The simulation sends no network traffic.
 
 ### Sign in
 
 The sign-in screen is the entry point to the VORTEX workspace.
 
 ![VORTEX demo sign-in screen with the project logo and a Sign in button](assets/screenshots/sign-in.png)
+
+### Organise tests by project and environment
+
+Projects group related test plans. The example shows the **Demo storefront** project with **Staging** selected alongside **Development** and **Production**.
+
+![VORTEX Projects view showing the Demo storefront project and its three environments](assets/screenshots/projects-and-environments.png)
 
 ### Configure a test
 
@@ -54,7 +60,7 @@ Reopen a run in the Results view, check how it ended and export the outcome alon
 
 ### Compare sender and receiver evidence
 
-In this demo report, the sender submitted 100 packets and the receiver matched 96 at its UDP socket. The report shows the two counters side by side, along with the retained observation window. The counters come from different measurement points, so the difference alone cannot establish packet loss. The screenshot uses synthetic data from a browser test.
+In this demo report, the sender submitted 100 packets and the receiver matched 96 at its UDP socket. The report shows the two counters side by side, along with observation-window coverage. The counters come from different measurement points, so the difference alone cannot establish packet loss. The screenshot uses synthetic data from a browser test.
 
 ![Demo VORTEX receiver report showing 100 packets submitted and 96 packets matched at the UDP socket](assets/screenshots/receiver-report.png)
 
