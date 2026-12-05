@@ -20,7 +20,13 @@ For example, a team testing a change to a network control can compare two runs w
 
 ## Dashboard walkthrough
 
-The first four screenshots show VORTEX in browser simulation mode with fictional data and synthetic counters. The simulation sends no network traffic.
+The walkthrough opens at the demo sign-in screen, then uses browser simulation to show the test workflow with fictional data and synthetic counters. The simulation sends no network traffic.
+
+### Sign in
+
+The sign-in screen is the entry point to the VORTEX workspace.
+
+![VORTEX demo sign-in screen with the project logo and a Sign in button](assets/screenshots/sign-in.png)
 
 ### Configure a test
 
